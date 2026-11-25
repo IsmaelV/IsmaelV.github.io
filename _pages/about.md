@@ -7,7 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-**Current Teaching:** I am currently teaching CSE5: Principles and Practice of AI as an instructor of record at UCSD! For more info, please check out [the course website](https://sites.google.com/ucsd.edu/cse5fall2026/home){:target="_blank"}.
+**Upcoming Teaching:** I have been assigned to teach CSE 25: *Introduction to AI* as an instructor of record at UCSD! I will create a course website soon for more information.
+{: .notice--info}
+
+**Current Teaching:** I am currently teaching CSE 5: *Principles and Practice of AI* as an instructor of record at UCSD! For more info, please check out [the course website](https://sites.google.com/ucsd.edu/cse5fall2026/home){:target="_blank"}.
 {: .notice--info}
 
 **Job Search:** In the 2026-2027 academic year, I am on the job market searching for various academic positions including (but not limited to) teaching-track, research-track, and post-doc opportunities.
