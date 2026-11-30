@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-**Upcoming Teaching:** I have been assigned to teach CSE 25: *Introduction to AI* as an instructor of record at UCSD! I will create a course website soon for more information.
-{: .notice--info}
+**Upcoming Teaching:** I have been assigned to teach CSE 25: *Introduction to AI* as an instructor of record at UCSD for Winter 2027! This is our early introductory course covering core ideas of AI through ML, without requiring college-level math and only assumes intro programming experience. This is aimed towards our AI majors at UCSD. I will create a course website soon for more information.
+{: .notice--success}
 
 **Current Teaching:** I am currently teaching CSE 5: *Principles and Practice of AI* as an instructor of record at UCSD! For more info, please check out [the course website](https://sites.google.com/ucsd.edu/cse5fall2026/home){:target="_blank"}.
 {: .notice--info}
